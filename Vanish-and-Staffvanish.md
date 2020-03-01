@@ -25,3 +25,19 @@ All this events can be enabled or disabled in the VanishListeners section in con
 How can youn also avoid this events? One way is by shifting while you perform them, so for example, if you break a block you wont be able to, but if you break it while pressing shift the action will be performed.
 
 And you also can avoid this events by disabling them for yourself with /v toggle or /sv toggle.
+
+
+# Invisibility Grade
+The vanish system uses the actual vanish from the Bukkit API and combines it in a packet level with ProtocolLib to enhange your invisibility. ProtocolLib is not a dependency so if you dont want to support this feature you can enable or disable in the config.yml file or you dont really need to install the plugin.
+
+## ProtocolLib
+If you are going to use ProtocolLib, it is really important that you keep it up to date. 
+What is a packet? It is information sent by the server so you can actually see other players and their animations.
+
+What packets does Staff Facilities work with?
+* GeneralEntityPacket: handles everything related to staying phisically hidden (actions, body, etc). Also handles destroying the packet of the vanished player so it cant be seen.
+* NamedSoundPacket: prevents players from hearing sounds performed by a vanished player.
+* PlayerInfoPacket: hides vanished players from the tablist.
+* ServerInfoPacket: is used to edit the online number and the online player list in the server selector.
+* TabCompletePacket: prevents players not allowed to see vanished players from seeing them with tab.
+* WorldParticlesPacket hides the particles a vanished player may cause when falling to the ground.
