@@ -32,10 +32,18 @@ And you also can avoid this events by disabling them for yourself with /v toggle
 
 
 # Invisibility Grade
-The vanish system uses the actual vanish from the Bukkit API and combines it in a packet level with ProtocolLib to enhange your invisibility. ProtocolLib is not a dependency so if you dont want to support this feature you can enable or disable in the config.yml file or you dont really need to install the plugin.
+The vanish system uses the actual vanish from the Bukkit API and combines it in a packet level with ProtocolLib to enhance your invisibility.
+
+Some features included in the vanish system: (they can enabled or disabled in config.yml file)
+* HideVanishedFromTargetCommands: this feature hides vanished players from Staff Faciltiies commands which use a target if the sender doesnt have the permission to see that vanished player. Example: player A is vanished and player B performs /tp A ; If player B cant see player A, then command will say player A couldnt be found.
+* VanishAvoidJoinQuit: when you join/quit while vanished it will be silent.
+* VanishAvoidCollision: it will let you avoid colliding with other players while you are vanished.
+* Other features listed below.
 
 ## ProtocolLib
+ProtocolLib is not a dependency so if you dont want to support this feature you can enable or disable in the config.yml file or you dont really need to install the plugin.
 If you are going to use ProtocolLib, it is really important that you keep it up to date. 
+
 What is a packet? It is information sent by the server so you can actually see other players and their animations.
 
 What packets does Staff Facilities work with?
@@ -58,3 +66,14 @@ sf.vanish.see.level.NUMBER means the level the online player has to be able to s
 sf.* permission sets you to max level.
 
 The max levels can be configured in the config.yml file. High numbers are not recommended. This feature for default is disabled.
+
+## Hooks with external plugins
+Staff Facilities, in order to bring you a better experience hooks with other plugins. Hooking means that both plugins will communicate, in this case, to improve your secrecy.
+
+The vanish system actually hooks with:
+* Citizens: to avoid being talked while vanished.
+* CMI: to avoid being set to AFK while vanished.
+* Dynmap: to avoid being showed in the map while vanished.
+* Essentials: to let the plugin know you are vanished so it can hide you of some of its features (such as /list).
+* ProtocolLib.
+* SuperTrails: to avoid trails being showed while vanished.
