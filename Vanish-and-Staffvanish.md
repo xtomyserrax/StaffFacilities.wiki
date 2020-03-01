@@ -9,3 +9,19 @@ Staffvanish works just the same as vanish, with the difference that it is intend
 The vanish system has many events working so others wont know what you are doing. What is an event? Well, it is a system which lets the plugin know when a certain task is performed. For example, lets say a player breaks a block, the plugin is alerted of this and it can cancel the event so the block is not broken. All vanish listeners can be enabled or disabled in the config.yml file, there is also the /v toggle and /sv toggle command, which will open a GUI so you can disable those events for yourself. So lets say that while you are vanished you still want to be able to break blocks, then you can disable Interact event and you will be allowed.
 
 So let me list you all the events you can handle and what they do:
+* PlayerPickUp: avoid picking up items while being vanished.
+* PlayerDrop: avoid dropping items while being vanished.
+* PlayerInteract: avoid interacting with items while being vanished. What is really interacting with items? It is basicly to right/left click an item you have in your hand or right/left clicking a block. This event is also called when you place or break a block.
+* PlayerDamage: avoid damaging entities while being vanished, also avoid being damaged.
+* PlayerChat: avoid sending messages to chat while being vanished. (This event is disabled for default)
+* PlayerHangingBreak: avoid breaking hangings while being vanished. What are hangings? They are items hanged in walls such as paintings.
+* PlayerVehicleCollision: avoid colliding with vehicles while vanished.
+* PlayerVehicleDestroy: avoid destroying vehicles while vanished.
+* PlayerTargeteable: avoid being targeted by mobs while being vanished.
+* SilentOpenChest: open chests silently while being vanished (this wont let you edit them).
+
+All this events can be enabled or disabled in the VanishListeners section in config.yml file (close to line 500).
+
+How can youn also avoid this events? One way is by shifting while you perform them, so for example, if you break a block you wont be able to, but if you break it while pressing shift the action will be performed.
+
+And you also can avoid this events by disabling them for yourself with /v toggle or /sv toggle.
