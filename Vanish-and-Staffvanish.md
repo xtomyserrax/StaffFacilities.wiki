@@ -45,3 +45,16 @@ What packets does Staff Facilities work with?
 * ServerInfoPacket: is used to edit the online number and the online player list in the server selector.
 * TabCompletePacket: prevents players not allowed to see vanished players from seeing them with tab.
 * WorldParticlesPacket hides the particles a vanished player may cause when falling to the ground.
+
+## Vanish Levels
+Vanish Levels are permissions which will layer the ability to see a vanished player and to be allowed to be seen by others. This can be configured in the config.yml file close to line 540.
+
+There are two kind of permissions: sf.vanish.level.NUMBER and sf.vanish.see.level.NUMBER (same goes with staffvanish, replacing vanish word with staffvanish)
+
+sf.vanish.level.NUMBER means the level a player needs to have to be able to see the player vanishing. For default it is level 1 and is given by sf.vanish
+
+sf.vanish.see.level.NUMBER means the level the online player has to be able to see a vanished player. For default regular players have 0 in level and sf.vanish.see permission sets you to level 1
+
+sf.* permission sets you to max level.
+
+The max levels can be configured in the config.yml file. High numbers are not recommended. This feature for default is disabled.
