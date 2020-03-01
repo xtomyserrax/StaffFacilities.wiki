@@ -1,8 +1,12 @@
 # Vanish and Staffvanish
 
-Vanish, is one of Staff Facilities' core features! It has been developed to strongly keep your secrecy so other cant know you are spectating them. It actually hooks with many plugins and supports ProtocolLib to enhance your security even more!
+Vanishing is one of many core features of StaffFacilities!
 
-Staffvanish works just the same as vanish, with the difference that it is intended for you to also be hidden from your staff and spectate them. All features will be explained for the vanish command but will work the same for staffvanish.
+It has been developed to strongly keep your secrecy so other players don't even realize you are spectating them. It hooks with many plugins like ProtocolLib to enhance your security even more!
+
+StaffFacilities works just as easy as other vanishing plugins but with the benefit of staying hidden from your staff as well to check their actions.
+
+Everything you need to know about vanishing and staffvanishing on your server will be explained here. All features will be explained for the vanish command but will work the same for staffvanish.
 
 
 # Listeners
