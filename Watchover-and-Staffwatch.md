@@ -29,4 +29,4 @@ You can enable or disable:
 * Vanish: allow vanishing the player when enabling watchover and to unvanish the player when disabling watchover!
 * VanishCommand: set the vanish command that will be issued when setting watchover on and off. For default it is the Staff Facilities vanish command.
 * VanishDisableOff: allow disabling vanish when the player sets watchover off. If true, when you get out of watchover, your vanish will be removed and you will be seen.
-* CommandsSystem: this is to enable the commands that will be performed when watchover is set on or off. This feature will be explained above.
+* CommandsSystem: this is to enable the commands that will be performed when watchover is set on or off. This feature will be explained bellow.
