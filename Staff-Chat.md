@@ -2,7 +2,7 @@
 
 Communicating with your staff is really important, that is why Staff Facilities offers you a Staff Chat.
 
-It has been developed to so you can secretly talk with your staff team in a private way. It is compatible with BungeeCord and also with DiscordSRV!
+It has been developed so you can secretly talk with your staff team in a private way. It is compatible with BungeeCord and also with DiscordSRV!
 
 ## Configuration Settings
 This settings can be found close to line 820 of the config.yml file.
