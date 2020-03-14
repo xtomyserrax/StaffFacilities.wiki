@@ -1,0 +1,37 @@
+# Staff Chat
+
+Communicating with your staff is really important, that is why Staff Facilities offers you a Staff Chat.
+
+It has been developed to so you can secretly talk with your staff team in a private way. It is compatible with BungeeCord and also with DiscordSRV!
+
+## Configuration Settings
+This settings can be found close to line 820 of the config.yml file.
+
+As placeholders you can use %name% to just put the name of the player, %displayname% to put the name with the rank/color the player has, %server% to put the server of player (only BungeeCord compatible) and %message% is to put the message the player is sending. Also, all StaffChat messages are compatible with PlaceholderAPI.
+
+Firstly, you can set the format of the StaffChat messages that will be sent ingame! For default you have:
+* StaffChatFormat: '&8[&bStaff Chat&8] &9%name%&7: &r&f%message%' (This one will be sent to non BungeeCord servers)
+* StaffChatFormatBungee: '&8[&bStaff Chat &8- &b%server%&8] &9%name%&7: &r&f%message%' (This one will be sent to servers compatible with BungeeCord)
+* StaffChatFormatDiscord: '&8[&bStaff Chat &8- &bDiscord&8] &9%name%&7: &r&f%message%' (This one is the one that will be sent from the discord channel if people talk there)
+
+Secondly, you can set the format of the StaffChat messages that will be sent to your discord channel! For default you have:
+* StaffChatFormatDiscordServer: '[Staff Chat] %name%: %message%' (This one will be sent if your server is not BungeeCord compatible)
+* StaffChatFormatDiscordServerBungee: '[Staff Chat - %server%] %name%: %message%' (This one will be sent if your server is BungeeCord compatible)
+
+And last but not least, you can also set an alias for staffchat. If you start your message with this alias, then the plugin will send your message to your staffchat even though you are not in staffchat mode. If you want the alias to be disabled, just leave it empty (like this: '')
+
+## BungeeCord
+You dont really need to do much to make StaffChat compatible with BungeeCord. You just need to enable BungeeCord compability with StaffFacilities and there you go! Explanation on how to do it can be found here: [BungeeCord Support Explanation](https://sfwiki.tk/index.php?page=faq)
+
+## DiscordSRV
+Making StaffChat compatible with DiscordSRV is really easy. First you need to install DiscordSRV which is explained here: [DiscordSRV Instalation](https://www.spigotmc.org/resources/discordsrv.18494/)
+
+Then you need to check that in StaffFacilities' config.yml file that DiscordSRV hook is enabled. For this, go to GeneralHooks (close to line 380) and set DiscordSRV to true (for default it is true).
+
+Now go to DiscordSRV's config.yml file. In Channels, add "sf:staffchat" as the game name channel, and then add the discord channel ID. Like in this example
+
+**Channels: {"general": "000000000000000000","sf:staffchat": "111111111111111111"}**
+
+Dont add sf:staffchat first because then DiscordSRV will use it as a general channel, and it will send server messages such as join/quit/death/etc.
+
+This channel you create on your discord server, will receive staffchat messages from ingame and also will send the messages written there to people allowed to read staffchat messages.
