@@ -30,9 +30,9 @@ Then you need to check that in StaffFacilities' config.yml file that DiscordSRV 
 
 Now go to DiscordSRV's config.yml file. In Channels, add "sf:staffchat" as the game name channel, and then add the discord channel ID. Like in this example
 
-**Channels: {"general": "000000000000000000","sf:staffchat": "111111111111111111"}**
+**Channels: {"global": "000000000000000000","sf:staffchat": "111111111111111111"}**
 
-Dont add sf:staffchat first because then DiscordSRV will use it as a general channel, and it will send server messages such as join/quit/death/etc.
+Dont add sf:staffchat first because then DiscordSRV will use it as a general channel, and it will send server messages such as join/quit/death/etc. Also, as you are adding a new channel, you need to name the first one "global", as that is how DiscordSRV knows that there it needs to send chat/join/quit/death/etc messages.
 
 This channel you create on your discord server, will receive staffchat messages from ingame and also will send the messages written there to people allowed to read staffchat messages.
 
