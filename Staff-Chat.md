@@ -36,10 +36,10 @@ Dont add sf:staffchat first because then DiscordSRV will use it as a general cha
 
 This channel you create on your discord server, will receive staffchat messages from ingame and also will send the messages written there to people allowed to read staffchat messages.
 
-### DiscordSRV And BungeeCord
+### DiscordSRV and BungeeCord
 As you might probably know, DiscordSRV wont be compatible with BungeeCord until the 2.0.0 version they are planning to release on Summer. So in the meantime, I made a workaround to make the hooking compatible with BungeeCord. What do you need to do? You just need to set the DiscordSRV hooking only in one server using Staff Facilities, just one.
 
 Lets say you have 3 servers: A, B and C. And lets say all three servers are using StaffFacilities and are bungee compatible. Well, then you just need to follow my instructions and set DiscordSRV sf:staffchat channel only on one of those three servers, then StaffFacilities will do the rest.
 
-### DiscordSRV And Vanish
+### DiscordSRV and Vanish
 DiscordSRV hasnt published an API to support third party vanish plugins. The new hooking system will be released on DiscordSRV 1.19.0 version, so after that version StaffFacilities will hook with the plugin to enhance your vanish experience.
