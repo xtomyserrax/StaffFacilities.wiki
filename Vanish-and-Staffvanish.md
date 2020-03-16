@@ -22,7 +22,7 @@ So let me list you all the events you can handle and what they do:
 * PlayerVehicleCollision: avoid colliding with vehicles while vanished.
 * PlayerVehicleDestroy: avoid destroying vehicles while vanished.
 * PlayerTargeteable: avoid being targeted by mobs while being vanished.
-* SilentOpenChest: open chests silently while being vanished (this wont let you edit them).
+* **SilentOpenChest**: open chests, trapped chests, shulkers, enderchests and barrels silently without anyone noticing it. This system doesnt support editing, if you want to edit the chest, you can open it while pressing SHIFT.
 
 All this events can be enabled or disabled in the VanishListeners section in config.yml file (close to line 500).
 
