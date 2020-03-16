@@ -30,3 +30,10 @@ You can enable or disable:
 * VanishCommand: set the vanish command that will be issued when setting watchover on and off. For default it is the Staff Facilities vanish command.
 * VanishDisableOff: allow disabling vanish when the player sets watchover off. If true, when you get out of watchover, your vanish will be removed and you will be seen.
 * CommandsSystem: this is to enable the commands that will be performed when watchover is set on or off. This feature will be explained bellow.
+
+## Commands System
+This configuration section is close to line 650. Watchover Commands is a system that will execute a number of commands when you enable and disable watchover. This can be useful, for example, to add your player to a watchover permission group when he sets it on, and remove the player from that permission group when he leaves watchover.
+
+In order for the commands to be executed, the player needs to have the permission for each command you configured. The permission will be like this: sf.watchover.command.LISTNUMBER (being LISTNUMBER the number you are setting for each command).
+
+PerformedByPlayer: If this is true, then the player is performing the command (and will need permision to do it, if false, the CONSOLE is performing the command)
