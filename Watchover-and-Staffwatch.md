@@ -2,7 +2,7 @@
 
 This features are the core of spectating. When you enable them, you get into a staff mode where you can spectate your players while taking advantage of different tools. And the most fascinating thing is that when you get back to normal, you will be teleported to your last location with your last inventory and gamemode!
 
-Both features share similar features, one is intended to spectate regular players while with the other one you have some tools to spectate your staff!
+Both systems share similar features and configurations, one is intended to spectate regular players while with the other one you have some tools to spectate your staff!
 
 You can find configurations for both systems close to line 600 and for the items at the bottom of the config.yml file!
 
