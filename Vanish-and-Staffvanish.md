@@ -73,7 +73,11 @@ Staff Facilities, in order to bring you a better experience hooks with other plu
 The vanish system actually hooks with:
 * Citizens: to avoid being talked while vanished.
 * CMI: to avoid being set to AFK while vanished.
+* DiscordSRV: to avoid being showed in commands such as "playerlist".
 * Dynmap: to avoid being showed in the map while vanished.
 * Essentials: to let the plugin know you are vanished so it can hide you of some of its features (such as /list).
 * ProtocolLib.
 * SuperTrails: to avoid trails being showed while vanished.
+
+### DiscordSRV and Vanish/StaffVanish
+After DiscordSRV version 1.19.0 (released on june 2020), SF now hooks with this plugin preventing vanished players from appearing in commands such as "playerlist". If you want to prevent the join/quit message, add this permission to your staff players:discordsrv.silentjoin and discordsrv.silentquit
