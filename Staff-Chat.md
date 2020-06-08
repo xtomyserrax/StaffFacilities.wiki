@@ -42,4 +42,4 @@ As you might probably know, DiscordSRV wont be compatible with BungeeCord until 
 Lets say you have 3 servers: A, B and C. And lets say all three servers are using StaffFacilities and are bungee compatible. Well, then you just need to follow my instructions and set DiscordSRV sf:staffchat channel only on one of those three servers, then StaffFacilities will do the rest.
 
 ### DiscordSRV and Vanish
-DiscordSRV hasnt published an API to support third party vanish plugins. The new hooking system will be released on DiscordSRV 1.19.0 version, so after that version StaffFacilities will hook with the plugin to enhance your vanish experience.
+After DiscordSRV version 1.19.0 (released on june 2020), SF now hooks with this plugin preventing vanished players from appearing in commands such as "playerlist". If you want to prevent the join/quit message, add this permission to your staff players:discordsrv.silentjoin and discordsrv.silentquit
