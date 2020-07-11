@@ -7,7 +7,7 @@ This regular method is one implemented by the spigot API, in which you can use t
 ### Hex Format Method
 This is another method implemented by StaffFacilities. For performance measures, this method is disabled by default and you need to manually enable it in the config.yml file. For enabling, go to the config file and in the Enable section set **RGBHexFormat** to true (close to line 53)
 
-After that, all messages sent by the plugin will also recognize this format for RGB support: **#ff7f50** (coral). Basicly, you need to put a **#** followed by the 6 hex numbers. [See the color](https://www.color-hex.com/color/ff7f50)
+After that, all messages sent by the plugin will also recognize this format for RGB support: **#ff0000** (true red). Basicly, you need to put a **#** followed by the 6 hex numbers. [See the color](https://www.color-hex.com/color/ff0000)
 
 ### Example of both methods:
 message: "&2Hey this is green! &x&f&f&7&f&5&0Here is the regular method with coral! #ff0000Here is the HEX format method with true red&b!"
