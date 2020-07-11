@@ -10,4 +10,4 @@ This is another method implemented by StaffFacilities. For performance measures,
 After that, all messages sent by the plugin will also recognize this format for RGB support: **#ff7f50** (coral). Basicly, you need to put a **#** followed by the 6 hex numbers. [See the color](https://www.color-hex.com/color/ff7f50)
 
 ### Example of both methods:
-message: "&2Hey this is green! &x&f&f&7&f&5&0Here is the regular method with coral! #ff0000Here is the HEX format method with true red&4!"
+message: "&2Hey this is green! &x&f&f&7&f&5&0Here is the regular method with coral! #ff0000Here is the HEX format method with true red&b!"
