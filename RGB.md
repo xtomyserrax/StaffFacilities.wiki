@@ -11,3 +11,5 @@ After that, all messages sent by the plugin will also recognize this format for 
 
 ### Example of both methods:
 message: "&2Hey this is green! &x&f&f&7&f&5&0Here is the regular method with coral! #ff0000Here is the HEX format method with true red&b!"
+
+![See an image of that message!](https://i.imgur.com/Dv8cOBn.jpg)
