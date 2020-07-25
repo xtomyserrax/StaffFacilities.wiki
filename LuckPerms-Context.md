@@ -28,6 +28,6 @@ Now that you know what Contexts are, here you have a list of Contexts you can us
 ## Example?
 Here you have an example of how you can set it:
 
-![ ](https://imgur.com/2vAWF19)
+![ ](https://i.imgur.com/2vAWF19.jpg)
 
-![ ](https://imgur.com/5uU8jQH)
+![ ](https://i.imgur.com/5uU8jQH.jpg)
