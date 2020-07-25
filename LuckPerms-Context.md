@@ -14,7 +14,20 @@ Check more information about how Context work and how to use them here: [context
 Now that you know what Contexts are, here you have a list of Contexts you can use from Staff Facilities with LuckPerms:
 
 * stafffacilities:commandspy=<true/false> ; It will return true if player is in command spy mode!
-* =<true/false> ; It will return true if player is
-* =<true/false> ; It will return true if player is
-* =<true/false> ; It will return true if player is
+* stafffacilities:duty=<true/false> ; It will return true if player is on duty!
+* stafffacilities:fakeleaved=<true/false> ; It will return true if player is fakeleaved!
+* stafffacilities:fly=<true/false> ; It will return true if player has fly mode enabled!
+* stafffacilities:frozen=<true/false> ; It will return true if player is frozen!
+* stafffacilities:god=<true/false> ; It will return true if player has god mode enabled!
+* stafffacilities:staffchat=<true/false> ; It will return true if player has staffchat enabled!
+* stafffacilities:staffvanished=<true/false> ; It will return true if player is staffvanished!
+* stafffacilities:staffwatch=<true/false> ; It will return true if player is on staffwatch!
+* stafffacilities:vanished=<true/false> ; It will return true if player is vanished!
+* stafffacilities:watchover=<true/false> ; It will return true if player is on watchover!
 
+## Example?
+Here you have an example of how you can set it:
+
+![ ](https://imgur.com/2vAWF19)
+
+![ ](https://imgur.com/5uU8jQH)
