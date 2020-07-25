@@ -3,6 +3,7 @@
 ## Features
 * [BungeeCord](https://github.com/xtomyserrax/StaffFacilities/wiki/BungeeCord)
 * [Developers API](https://github.com/xtomyserrax/StaffFacilities/wiki/Developers-API)
+* [LuckPerms Context](https://github.com/xtomyserrax/StaffFacilities/wiki/LuckPerms-Context)
 * [PlaceholderAPI](https://github.com/xtomyserrax/StaffFacilities/wiki/PlaceholderAPI)
 * [RGB Compability](https://github.com/xtomyserrax/StaffFacilities/wiki/RGB)
 * [Staff Chat](https://github.com/xtomyserrax/StaffFacilities/wiki/Staff-Chat)
