@@ -39,7 +39,7 @@ This channel you create on your discord server, will receive staffchat messages 
 ### DiscordSRV and BungeeCord
 As you might probably know, DiscordSRV wont be compatible with BungeeCord until the 2.0.0 version they are planning to release on Summer. So in the meantime, I made a workaround to make the hooking compatible with BungeeCord. What do you need to do? You just need to set the DiscordSRV hooking only in one server using Staff Facilities, just one.
 
-Lets say you have 3 servers: A, B and C. And lets say all three servers are using StaffFacilities and are bungee compatible. Well, then you just need to follow my instructions and set DiscordSRV sf:staffchat channel only on one of those three servers, then StaffFacilities will do the rest.
+Lets say you have 3 servers: A, B and C. And lets say all three servers are using StaffFacilities and are bungee compatible. Well, then you just need to follow my instructions and set DiscordSRV sf:staffchat channel only on one of those three servers, then StaffFacilities will do the rest. For this to work fine I recommend you to add DiscordSRV in the most crowded server you have.
 
 ### DiscordSRV and Vanish
 After DiscordSRV version 1.19.0 (released on june 2020), SF now hooks with this plugin preventing vanished players from appearing in commands such as "playerlist". If you want to prevent the join/quit message, add this permission to your staff players:discordsrv.silentjoin and discordsrv.silentquit
