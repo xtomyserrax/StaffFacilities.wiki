@@ -54,6 +54,8 @@ What packets does Staff Facilities work with?
 * TabCompletePacket: prevents players not allowed to see vanished players from seeing them with tab.
 * WorldParticlesPacket hides the particles a vanished player may cause when falling to the ground.
 
+You can Enable ProtocolLib hook close to line 417 and you can enable this packets configuration close to line 600.
+
 ## Vanish Levels
 Vanish Levels are permissions which will layer the ability to see a vanished player and to be allowed to be seen by others. This can be configured in the config.yml file close to line 540.
 
