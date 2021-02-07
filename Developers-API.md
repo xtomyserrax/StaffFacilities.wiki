@@ -39,7 +39,21 @@ Once you have already added the API to your build path, you can start using our 
 
 ### Events
 
+All API events are located in the me.xtomyserrax.StaffFacilities.api.events package. Current Events:
+* PlayerDutyEvent
+* PlayerFakeleaveEvent
+* PlayerStaffvanishEvent
+* PlayerStaffwatchEvent
+* PlayerVanishEvent
+* PlayerWatchoverEvent
+
+You can see what those events do and its methods here: [Events Package](https://github.com/xtomyserrax/StaffFacilities/tree/master/src/main/java/me/xtomyserrax/StaffFacilities/api/events)
+
 ### Methods
+
+All API methods are located in the me.xtomyserrax.StaffFacilities.SFAPI class. You can simply access them by doing SFAPI.isPlayerVanished(player);
+
+You can check here: [SFAPI Class](https://github.com/xtomyserrax/StaffFacilities/blob/master/src/main/java/me/xtomyserrax/StaffFacilities/SFAPI.java)
 
 ```java
     /**
@@ -181,4 +195,19 @@ Once you have already added the API to your build path, you can start using our 
      * @return an {@link ArrayList} of all players who are suspected XRayers
      */
     ArrayList<Player> xRaySuspectPlayers();
+```
+
+### Example
+
+Prevent players that are off duty to vanish.
+
+```java
+@EventHandler(ignoreCancelled=true)
+public void onVanishEvent(PlayerVanishEvent e) {
+    Player player = e.getPlayer();
+    if (!SFAPI.isPlayerOnDuty(player)) {
+        event.setCancelled(true);
+        player.sendMessage("You must be On Duty to vanish");
+    }
+}
 ```
