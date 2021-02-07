@@ -1,5 +1,7 @@
 ## Setup the API
 
+For repositories, more info can be found here: [jitpack](https://jitpack.io/#xtomyserrax/StaffFacilities)
+
 ### JAR
 In case you want to manually add the API jar, you can download it here: [releases](https://github.com/xtomyserrax/StaffFacilities/releases)
 
