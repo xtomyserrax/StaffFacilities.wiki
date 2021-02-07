@@ -15,7 +15,7 @@ If you are using Maven you can use this to download the dependency:
 <dependency>
   <groupId>com.github.xtomyserrax</groupId>
   <artifactId>StaffFacilities</artifactId>
-  <version>5.0.6.0</version> // The latest TAG
+  <version>5.0.6.0</version>
 </dependency>
 ```
 
