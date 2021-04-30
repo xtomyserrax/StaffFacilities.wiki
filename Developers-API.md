@@ -51,6 +51,17 @@ All API events are located in the me.xtomyserrax.StaffFacilities.api.events pack
 
 You can see what those events do and its methods here: [Events Package](https://github.com/xtomyserrax/StaffFacilities/tree/master/src/main/java/me/xtomyserrax/StaffFacilities/api/events)
 
+### Vanish Check (without dependency)
+
+```java
+    public static boolean isVanished(Player player) {
+        if (player.hasMetadata("vanished") && !player.getMetadata("vanished").isEmpty()) {
+            return player.getMetadata("vanished").get(0).asBoolean();
+        }
+        return false;
+    }
+```
+
 ### Methods
 
 All API methods are located in the me.xtomyserrax.StaffFacilities.SFAPI class. You can simply access them by doing SFAPI.isPlayerVanished(player);
