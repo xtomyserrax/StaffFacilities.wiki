@@ -87,3 +87,5 @@ After DiscordSRV version 1.19.0 (released on june 2020), SF now hooks with this 
 ### TAB Plugins Compatible with Vanish
 This are plugins I know that are compatible with StaffFaclities vanish system and from others plugins as well:
 * [BungeeTabListPlus](https://www.spigotmc.org/resources/bungeetablistplus.313/) (by CodeCrafter47)
+* [TAB](https://www.spigotmc.org/resources/bungeetablistplus.313/) (by NEZNAMY)
+* [[Animated Tab] - TabList](https://www.spigotmc.org/resources/animated-tab-tablist.46229/) (by Toldi)
