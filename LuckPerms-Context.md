@@ -33,3 +33,5 @@ Here you have an example of how you can set it:
 ![ ](https://i.imgur.com/2vAWF19.jpg)
 
 ![ ](https://i.imgur.com/5uU8jQH.jpg)
+
+With this example only a player who is staffvanished will be able to see another another staffvanished player.
