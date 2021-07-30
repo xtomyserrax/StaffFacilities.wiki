@@ -12,7 +12,8 @@ For **PlaceholderAPI**:
 3. Stop your server and then start it.
 4. Run this command: /papi ecloud download StaffFacilities
 5. Run this command: /papi reload
-Manual installation: https://api.extendedclip.com/expansions/stafffacilities/
+
+For Manual installation: https://api.extendedclip.com/expansions/stafffacilities/
 
 Everytime you need to update the expansion, you just need to follow instruction number 4 and 5 (of course always have SF and PAPI up to date).
 
