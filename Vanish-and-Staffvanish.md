@@ -78,6 +78,7 @@ The vanish system actually hooks with:
 * DiscordSRV: to avoid being showed in commands such as "playerlist".
 * Dynmap: to avoid being showed in the map while vanished.
 * Essentials: to let the plugin know you are vanished so it can hide you of some of its features (such as /list).
+* Pl3xMap: to avoid being showed in the map while vanished.
 * ProtocolLib.
 * SuperTrails: to avoid trails being showed while vanished.
 
