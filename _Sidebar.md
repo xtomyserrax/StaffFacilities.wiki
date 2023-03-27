@@ -1,6 +1,7 @@
 ### [Home](https://github.com/xtomyserrax/StaffFacilities/wiki)
 ### [Permissions List](https://github.com/xtomyserrax/StaffFacilities/wiki/Permissions-List)
 ### [Commands List](https://github.com/xtomyserrax/StaffFacilities/wiki/Commands-List)
+### [FAQ](https://github.com/xtomyserrax/StaffFacilities/wiki/FAQ)
 
 ## Features
 * [BungeeCord](https://github.com/xtomyserrax/StaffFacilities/wiki/BungeeCord)
