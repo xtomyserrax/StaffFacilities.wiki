@@ -9,4 +9,4 @@ Staff Facilities, is a spigot premium plugin which will add tons of features to 
 * [Discord server](https://discord.gg/FGgEshD)
 * [Commands list](https://github.com/xtomyserrax/StaffFacilities/wiki/Commands-List)
 * [Permissions List](https://github.com/xtomyserrax/StaffFacilities/wiki/Permissions-List)
-* [Frequently Asked Questions](https://sfwiki.tk/index.php?page=faq)
+* [Frequently Asked Questions](https://github.com/xtomyserrax/StaffFacilities/wiki/FAQ)
